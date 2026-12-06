@@ -47,22 +47,22 @@ export default function SecurityPage({ lang }: Props) {
   return (
     <div className="max-w-4xl mx-auto px-6 py-24">
       <div className="text-center mb-16">
-        <h1 className="text-4xl md:text-5xl font-black text-[#172033] mb-6">{t.title}</h1>
-        <p className="text-lg text-[#475467]">{t.subtitle}</p>
+        <h1 className="text-4xl md:text-5xl font-black text-[#172033] dark:text-[#f1f5f9] mb-6">{t.title}</h1>
+        <p className="text-lg text-[#475467] dark:text-slate-300">{t.subtitle}</p>
       </div>
 
       {/* Measures */}
       <div className="card-white p-8 mb-8">
-        <h2 className="text-xl font-bold text-[#172033] mb-6">{t.section1.title}</h2>
+        <h2 className="text-xl font-bold text-[#172033] dark:text-[#f1f5f9] mb-6">{t.section1.title}</h2>
         <div className="grid md:grid-cols-2 gap-6">
           {t.section1.items.map((item, i) => (
             <div key={i} className="flex gap-4">
-              <div className="w-10 h-10 rounded-xl bg-[#EFF4FF] flex items-center justify-center shrink-0">
-                <item.icon className="w-5 h-5 text-[#1746D2]" />
+              <div className="w-10 h-10 rounded-xl bg-[#EFF4FF] dark:bg-[#1e293b] flex items-center justify-center shrink-0">
+                <item.icon className="w-5 h-5 text-[#1746D2] dark:text-[#60a5fa]" aria-hidden="true" />
               </div>
               <div>
-                <h3 className="font-semibold text-[#172033] mb-1">{item.title}</h3>
-                <p className="text-sm text-[#475467]">{item.desc}</p>
+                <h3 className="font-semibold text-[#172033] dark:text-[#f1f5f9] mb-1">{item.title}</h3>
+                <p className="text-sm text-[#475467] dark:text-slate-300">{item.desc}</p>
               </div>
             </div>
           ))}
@@ -71,14 +71,14 @@ export default function SecurityPage({ lang }: Props) {
 
       {/* Report */}
       <div className="card-white p-8 mb-8">
-        <h2 className="text-xl font-bold text-[#172033] mb-4">{t.section2.title}</h2>
-        <p className="text-[#475467] mb-4">{t.section2.desc}</p>
-        <p className="text-sm text-[#475467]"><strong>{isEn ? 'Contact:' : 'Contact :'}</strong> {t.section2.contact}</p>
-        <p className="text-sm text-[#475467] mt-2">{t.section2.expected}</p>
+        <h2 className="text-xl font-bold text-[#172033] dark:text-[#f1f5f9] mb-4">{t.section2.title}</h2>
+        <p className="text-[#475467] dark:text-slate-300 mb-4">{t.section2.desc}</p>
+        <p className="text-sm text-[#475467] dark:text-slate-300"><strong>{isEn ? 'Contact:' : 'Contact :'}</strong> {t.section2.contact}</p>
+        <p className="text-sm text-[#475467] dark:text-slate-300 mt-2">{t.section2.expected}</p>
       </div>
 
       <div className="text-center">
-        <p className="text-xs text-slate-400">{t.notice}</p>
+        <p className="text-xs text-slate-600 dark:text-slate-300">{t.notice}</p>
       </div>
     </div>
   );

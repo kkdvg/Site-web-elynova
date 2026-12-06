@@ -33,9 +33,9 @@ export default function About({ lang }: Props) {
   return (
     <div className="max-w-7xl mx-auto px-6 py-24">
       <div className="max-w-3xl mx-auto text-center mb-16">
-        <span className="text-sm font-semibold text-[#1746D2] uppercase tracking-wider">{t.tagline}</span>
-        <h1 className="text-4xl md:text-5xl font-black text-[#172033] mt-4 mb-8">{t.title}</h1>
-        <p className="text-lg text-[#475467] leading-relaxed">{t.desc}</p>
+        <span className="text-sm font-semibold text-[#1746D2] dark:text-[#60a5fa] uppercase tracking-wider">{t.tagline}</span>
+        <h1 className="text-4xl md:text-5xl font-black text-[#172033] dark:text-[#f1f5f9] mt-4 mb-8">{t.title}</h1>
+        <p className="text-lg text-[#475467] dark:text-slate-300 leading-relaxed">{t.desc}</p>
       </div>
 
       {/* Values */}
@@ -47,19 +47,19 @@ export default function About({ lang }: Props) {
           { title: t.value4_title, desc: t.value4_desc, color: '#D12B9A' },
         ].map((val) => (
           <div key={val.title} className="card-white p-6 text-center hover:shadow-xl transition-shadow">
-            <div className="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center text-white font-bold" style={{ backgroundColor: val.color }}>{val.title[0]}</div>
-            <h3 className="font-bold text-[#172033] mb-2">{val.title}</h3>
-            <p className="text-sm text-[#475467]">{val.desc}</p>
+            <div className="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center text-white font-bold" style={{ backgroundColor: val.color }} aria-hidden="true">{val.title[0]}</div>
+            <h2 className="font-bold text-[#172033] dark:text-[#f1f5f9] mb-2">{val.title}</h2>
+            <p className="text-sm text-[#475467] dark:text-slate-300">{val.desc}</p>
           </div>
         ))}
       </div>
 
       {/* Contact */}
-      <div className="text-center py-12 border-t border-[#E5EAF2] mt-8">
-        <h2 className="text-2xl font-black text-[#172033] mb-4">{lang === 'en' ? 'Contact Us' : 'Contactez-nous'}</h2>
-        <p className="text-[#475467] mb-4">{lang === 'en' ? 'Have questions or want to learn more? Reach out to us.' : 'Des questions ou souhaitez en savoir plus ? Contactez-nous.'}</p>
-        <a href="mailto:jokalou51@gmail.com" className="inline-flex items-center gap-2 text-[#1746D2] font-bold text-lg hover:text-[#D12B9A] transition-colors">
-          <Mail size={20} /> jokalou51@gmail.com
+      <div className="text-center py-12 border-t border-[#E5EAF2] dark:border-[#1e293b] mt-8">
+        <h2 className="text-2xl font-black text-[#172033] dark:text-[#f1f5f9] mb-4">{lang === 'en' ? 'Contact Us' : 'Contactez-nous'}</h2>
+        <p className="text-[#475467] dark:text-slate-300 mb-4">{lang === 'en' ? 'Have questions or want to learn more? Reach out to us.' : 'Des questions ou souhaitez en savoir plus ? Contactez-nous.'}</p>
+        <a href="mailto:jokalou51@gmail.com" className="inline-flex items-center gap-2 text-[#1746D2] dark:text-[#60a5fa] font-bold text-lg hover:text-[#D12B9A] transition-colors">
+          <Mail size={20} aria-hidden="true" /> jokalou51@gmail.com
         </a>
       </div>
     </div>

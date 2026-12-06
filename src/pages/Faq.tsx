@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { ChevronDown, ChevronUp } from 'lucide-react';
 
 interface Props { lang: 'en' | 'fr'; }
@@ -37,10 +38,10 @@ export default function FAQPage({ lang }: Props) {
   return (
     <div className="max-w-3xl mx-auto px-6 py-24">
       <div className="text-center mb-16">
-        <h1 className="text-4xl md:text-5xl font-black text-[#172033] mb-6">
+        <h1 className="text-4xl md:text-5xl font-black text-[#172033] dark:text-[#f1f5f9] mb-6">
           {lang === 'en' ? 'FAQ' : 'FAQ'}
         </h1>
-        <p className="text-lg text-[#475467]">
+        <p className="text-lg text-[#475467] dark:text-slate-300">
           {lang === 'en' ? 'Frequently asked questions about ElyNova.' : 'Questions fréquemment posées sur ElyNova.'}
         </p>
       </div>
@@ -49,19 +50,22 @@ export default function FAQPage({ lang }: Props) {
         {faqs.map((faq, i) => (
           <div key={i} className="card-white overflow-hidden">
             <button
+              type="button"
               onClick={() => setOpenIndex(openIndex === i ? null : i)}
+              aria-expanded={openIndex === i}
+              aria-controls={`faq-panel-${i}`}
               className="w-full flex items-center justify-between p-6 text-left"
             >
-              <span className="font-semibold text-[#172033] pr-4">{faq.q}</span>
+              <span className="font-semibold text-[#172033] dark:text-[#f1f5f9] pr-4">{faq.q}</span>
               {openIndex === i ? (
-                <ChevronUp className="w-5 h-5 text-[#1746D2] shrink-0" />
+                <ChevronUp className="w-5 h-5 text-[#1746D2] dark:text-[#60a5fa] shrink-0" aria-hidden="true" />
               ) : (
-                <ChevronDown className="w-5 h-5 text-[#1746D2] shrink-0" />
+                <ChevronDown className="w-5 h-5 text-[#1746D2] dark:text-[#60a5fa] shrink-0" aria-hidden="true" />
               )}
             </button>
             {openIndex === i && (
-              <div className="px-6 pb-6">
-                <p className="text-[#475467] leading-relaxed">{faq.a}</p>
+              <div id={`faq-panel-${i}`} className="px-6 pb-6">
+                <p className="text-[#475467] dark:text-slate-300 leading-relaxed">{faq.a}</p>
               </div>
             )}
           </div>
@@ -69,13 +73,13 @@ export default function FAQPage({ lang }: Props) {
       </div>
 
       <div className="text-center mt-12">
-        <p className="text-[#475467]">
+        <p className="text-[#475467] dark:text-slate-300">
           {lang === 'en'
             ? 'Still have questions? '
             : 'Vous avez encore des questions ? '}
-          <a href="/contact" className="text-[#1746D2] font-semibold hover:underline">
+          <Link to="/contact" className="text-[#1746D2] dark:text-[#60a5fa] font-semibold hover:underline">
             {lang === 'en' ? 'Contact us →' : 'Contactez-nous →'}
-          </a>
+          </Link>
         </p>
       </div>
     </div>

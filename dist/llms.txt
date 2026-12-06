@@ -1,0 +1,46 @@
+# ElyNova
+
+> ElyNova is a transparent, community-driven Web3 ecosystem built on the Solana blockchain, featuring accessible community mining via Telegram and the ELY digital asset (fixed supply: 350,000,000 ELY).
+
+## Presentation
+
+ElyNova aims to make Web3 participation simple, accessible, and verifiable on-chain without complex setup, intrusive KYC barriers on the showcase portal, or unrealistic financial promises.
+
+- **Blockchain Network**: Solana
+- **Native Token**: ELY (`350,000,000 ELY` fixed total supply)
+- **Allocation Model**:
+  - Community (Mining, Airdrops & Initiatives): 70% (`245,000,000 ELY`)
+  - Liquidity Strategy Reserve: 15% (`52,500,000 ELY`)
+  - Team (12-month lock, progressive release): 10% (`35,000,000 ELY`)
+  - Partnerships, Development & Marketing: 5% (`17,500,000 ELY`)
+
+## Key Features
+
+- **Telegram Community Mining**: 24-hour mining cycles, daily missions, and referral bonuses directly accessible through the ElyNova Telegram Mini App.
+- **On-Chain Solana Withdrawals**: Direct ELY withdrawals to personal Solana wallets (first withdrawal cycle active in November 2026).
+- **No-KYC Philosophy & Public Transparency**: Public verification of supply, allocations, and transactions via Solscan.
+- **Planned Ecosystem Expansion**: Exchange platform listings (March 2027), liquidity pools, staking, NFT marketplace, DeFi suite, and ELY DAO governance.
+
+## Official Links
+
+- [Official Website](https://elynova.digital/)
+- [Telegram Mining Bot](https://t.me/ElyNova_bot?start=ref_6628765249)
+- [Official Telegram Channel](https://t.me/elynova_official)
+- [Official YouTube Channel](https://www.youtube.com/@Elynova_official)
+- [Solscan Blockchain Explorer](https://solscan.io/)
+- Support Email: `jokalou51@gmail.com`
+
+## Public Documentation
+
+- [Home](https://elynova.digital/): Overview of the ElyNova ecosystem, core pillars, and roadmap highlights.
+- [Whitepaper](https://elynova.digital/whitepaper): Full project documentation covering utility, tokenomics, technology, and roadmap.
+- [Tokenomics](https://elynova.digital/tokenomics): Detailed supply breakdown, allocation chart, and consistency rules.
+- [ELY Token](https://elynova.digital/token): Token specifications, current utility, and future use cases.
+- [Mining Guide](https://elynova.digital/mining): Step-by-step instructions on mining cycles, missions, referrals, and withdrawals.
+- [Ecosystem](https://elynova.digital/ecosystem): Overview of active and upcoming ElyNova products.
+- [Roadmap](https://elynova.digital/roadmap): Project milestones from January 2026 development through 2027+ expansion.
+- [Transparency](https://elynova.digital/transparency): Public verification status and on-chain proofs.
+- [Security](https://elynova.digital/security): Platform security principles and vulnerability reporting information.
+- [FAQ](https://elynova.digital/faq): Answers to common questions about ElyNova, mining, and withdrawals.
+- [News & Updates](https://elynova.digital/news): Official project announcements.
+- [Contact](https://elynova.digital/contact): Official communication channels and support form.

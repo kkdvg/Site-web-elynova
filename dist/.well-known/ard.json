@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "name": "ElyNova",
+  "tagline": "BUILD. PARTICIPATE. GROW.",
+  "description": "Official institutional portal of the ElyNova Web3 ecosystem on Solana, featuring community mining via Telegram, transparent tokenomics, and the ELY token.",
+  "url": "https://elynova.digital",
+  "languages": ["en", "fr"],
+  "llms_txt": "https://elynova.digital/llms.txt",
+  "token": {
+    "symbol": "ELY",
+    "network": "Solana",
+    "total_supply": 350000000,
+    "allocations": [
+      { "category": "Community", "percentage": 70, "amount": 245000000 },
+      { "category": "Liquidity", "percentage": 15, "amount": 52500000 },
+      { "category": "Team", "percentage": 10, "amount": 35000000, "lock_months": 12 },
+      { "category": "Partnerships, Development & Marketing", "percentage": 5, "amount": 17500000 }
+    ]
+  },
+  "documentation": [
+    { "title": "Whitepaper", "url": "https://elynova.digital/whitepaper" },
+    { "title": "Tokenomics", "url": "https://elynova.digital/tokenomics" },
+    { "title": "Token ELY", "url": "https://elynova.digital/token" },
+    { "title": "Mining Guide", "url": "https://elynova.digital/mining" },
+    { "title": "Ecosystem", "url": "https://elynova.digital/ecosystem" },
+    { "title": "Roadmap", "url": "https://elynova.digital/roadmap" },
+    { "title": "Transparency", "url": "https://elynova.digital/transparency" },
+    { "title": "Security", "url": "https://elynova.digital/security" },
+    { "title": "FAQ", "url": "https://elynova.digital/faq" }
+  ],
+  "official_channels": {
+    "telegram_bot": "https://t.me/ElyNova_bot?start=ref_6628765249",
+    "telegram_channel": "https://t.me/elynova_official",
+    "youtube": "https://www.youtube.com/@Elynova_official",
+    "support_email": "jokalou51@gmail.com"
+  }
+}

@@ -38,44 +38,44 @@ export default function TokenPage({ lang }: Props) {
     <div className="max-w-7xl mx-auto px-6 py-24">
       {/* Header */}
       <div className="text-center max-w-3xl mx-auto mb-16">
-        <h1 className="text-4xl md:text-5xl font-black text-[#172033] mb-6">{t.title}</h1>
-        <p className="text-lg text-[#475467]">{t.subtitle}</p>
+        <h1 className="text-4xl md:text-5xl font-black text-[#172033] dark:text-[#f1f5f9] mb-6">{t.title}</h1>
+        <p className="text-lg text-[#475467] dark:text-slate-300">{t.subtitle}</p>
       </div>
 
       <div className="grid lg:grid-cols-3 gap-12 items-start">
         {/* Left — Token Info */}
         <div className="lg:col-span-2 space-y-8">
           <div className="card-white p-8">
-            <h2 className="text-2xl font-bold text-[#172033] mb-6">{lang === 'en' ? 'Token Information' : 'Informations du Token'}</h2>
+            <h2 className="text-2xl font-bold text-[#172033] dark:text-[#f1f5f9] mb-6">{lang === 'en' ? 'Token Information' : 'Informations du Token'}</h2>
 
             <div className="grid md:grid-cols-2 gap-6 mb-8">
               {[
-                [lang === 'en' ? 'Symbol' : 'Symbole', <span className="text-3xl font-black text-[#1746D2]">{t.symbol}</span>],
-                [lang === 'en' ? 'Network' : 'Réseau', <span className="text-xl font-bold text-[#172033]">{t.network}</span>],
-                [lang === 'en' ? 'Total Supply' : 'Offre Totale', <span className="text-xl font-bold text-[#172033]">{t.total_supply}</span>],
-                [lang === 'en' ? 'Contract Address' : 'Adresse du Contrat', <code className="text-xs bg-slate-100 px-2 py-1 rounded">{t.contract_addr}</code>],
+                [lang === 'en' ? 'Symbol' : 'Symbole', <span className="text-3xl font-black text-[#1746D2] dark:text-[#60a5fa]">{t.symbol}</span>],
+                [lang === 'en' ? 'Network' : 'Réseau', <span className="text-xl font-bold text-[#172033] dark:text-[#f1f5f9]">{t.network}</span>],
+                [lang === 'en' ? 'Total Supply' : 'Offre Totale', <span className="text-xl font-bold text-[#172033] dark:text-[#f1f5f9]">{t.total_supply}</span>],
+                [lang === 'en' ? 'Contract Address' : 'Adresse du Contrat', <code className="text-xs bg-slate-100 dark:bg-[#1e293b] dark:text-slate-200 px-2 py-1 rounded">{t.contract_addr}</code>],
               ].map(([label, val], i) => (
-                <div key={i} className="pb-4 border-b border-[#E5EAF2]">
-                  <p className="text-sm text-[#475467] mb-1">{label}</p>
+                <div key={i} className="pb-4 border-b border-[#E5EAF2] dark:border-[#1e293b]">
+                  <p className="text-sm text-[#475467] dark:text-slate-300 mb-1">{label}</p>
                   {val}
                 </div>
               ))}
             </div>
 
-            <a href="https://solscan.io/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-[#1746D2] font-semibold hover:underline">
-              {t.explorer_solscan} <ExternalLink size={16} />
+            <a href="https://solscan.io/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-[#1746D2] dark:text-[#60a5fa] font-semibold hover:underline">
+              {t.explorer_solscan} <ExternalLink size={16} aria-hidden="true" />
             </a>
           </div>
 
           <div className="card-white p-8">
-            <h2 className="text-2xl font-bold text-[#172033] mb-6">{t.utility_title}</h2>
+            <h2 className="text-2xl font-bold text-[#172033] dark:text-[#f1f5f9] mb-6">{t.utility_title}</h2>
 
             <div className="mb-6">
-              <h3 className="font-semibold text-[#1746D2] mb-3">{t.utility_current}</h3>
+              <h3 className="font-semibold text-[#1746D2] dark:text-[#60a5fa] mb-3">{t.utility_current}</h3>
               <ul className="space-y-2">
                 {t.utility_items.map((item, i) => (
-                  <li key={i} className="flex items-start gap-2 text-[#475467]">
-                    <span className="w-2 h-2 rounded-full bg-[#1746D2] mt-2 shrink-0" />
+                  <li key={i} className="flex items-start gap-2 text-[#475467] dark:text-slate-300">
+                    <span className="w-2 h-2 rounded-full bg-[#1746D2] dark:bg-[#60a5fa] mt-2 shrink-0" />
                     {item}
                   </li>
                 ))}
@@ -83,11 +83,11 @@ export default function TokenPage({ lang }: Props) {
             </div>
 
             <div>
-              <h3 className="font-semibold text-[#D12B9A] mb-3">{t.utility_future}</h3>
+              <h3 className="font-semibold text-[#D12B9A] dark:text-[#f472b6] mb-3">{t.utility_future}</h3>
               <ul className="space-y-2">
                 {t.utility_future_items.map((item, i) => (
-                  <li key={i} className="flex items-start gap-2 text-[#475467]">
-                    <span className="w-2 h-2 rounded-full bg-[#D12B9A] mt-2 shrink-0" />
+                  <li key={i} className="flex items-start gap-2 text-[#475467] dark:text-slate-300">
+                    <span className="w-2 h-2 rounded-full bg-[#D12B9A] dark:bg-[#f472b6] mt-2 shrink-0" />
                     {item}
                   </li>
                 ))}
@@ -99,12 +99,20 @@ export default function TokenPage({ lang }: Props) {
         {/* Right — Quick Card */}
         <div className="space-y-6">
           <div className="card-white p-8 text-center">
-            <img src="/assets/token_1767780195906-1jc-AAZZ.png" alt="ELY Token" className="w-32 h-32 object-contain mx-auto mb-6" />
-            <h3 className="font-bold text-2xl text-[#172033] mb-2">{t.symbol}</h3>
-            <p className="text-[#475467] mb-4">{t.total_supply}</p>
+            <img
+              src="/assets/token_1767780195906-1jc-AAZZ.png"
+              alt={lang === 'en' ? 'ElyNova ELY Token emblem' : 'Emblème du token ElyNova ELY'}
+              width={128}
+              height={128}
+              loading="lazy"
+              decoding="async"
+              className="w-32 h-32 object-contain mx-auto mb-6"
+            />
+            <h2 className="font-bold text-2xl text-[#172033] dark:text-[#f1f5f9] mb-2">{t.symbol}</h2>
+            <p className="text-[#475467] dark:text-slate-300 mb-4">{t.total_supply}</p>
             <Link to="/tokenomics" className="btn-primary w-full">
               {lang === 'en' ? 'View Tokenomics' : 'Voir la Tokenomics'}
-              <ArrowRight size={18} />
+              <ArrowRight size={18} aria-hidden="true" />
             </Link>
           </div>
         </div>

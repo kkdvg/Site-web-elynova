@@ -51,14 +51,14 @@ export default function MiningPage({ lang }: Props) {
     <div className="max-w-7xl mx-auto px-6 py-24">
       {/* Header */}
       <div className="text-center max-w-3xl mx-auto mb-16">
-        <h1 className="text-4xl md:text-5xl font-black text-[#172033] mb-6">{t.title}</h1>
-        <p className="text-lg text-[#475467]">{t.subtitle}</p>
-        <p className="text-sm text-amber-600 mt-4">{t.status_note}</p>
+        <h1 className="text-4xl md:text-5xl font-black text-[#172033] dark:text-[#f1f5f9] mb-6">{t.title}</h1>
+        <p className="text-lg text-[#475467] dark:text-slate-300">{t.subtitle}</p>
+        <p className="text-sm text-amber-700 dark:text-amber-300 mt-4">{t.status_note}</p>
       </div>
 
       {/* Steps */}
       <div className="mb-16">
-        <h2 className="text-2xl font-bold text-[#172033] mb-8 text-center">{t.steps_title}</h2>
+        <h2 className="text-2xl font-bold text-[#172033] dark:text-[#f1f5f9] mb-8 text-center">{t.steps_title}</h2>
         <div className="grid md:grid-cols-4 gap-6">
           {[
             { title: t.step1_title, desc: t.step1_desc, num: '01' },
@@ -67,9 +67,9 @@ export default function MiningPage({ lang }: Props) {
             { title: t.step4_title, desc: t.step4_desc, num: '04' },
           ].map((step) => (
             <div key={step.num} className="card-white p-6 relative overflow-hidden">
-              <span className="absolute -top-2 -right-2 text-8xl font-black text-[#EFF4FF] select-none">{step.num}</span>
-              <h3 className="font-bold text-[#172033] mb-3 relative z-10">{step.title}</h3>
-              <p className="text-sm text-[#475467] relative z-10">{step.desc}</p>
+              <span className="absolute -top-2 -right-2 text-8xl font-black text-[#EFF4FF] dark:text-[#1e293b] select-none" aria-hidden="true">{step.num}</span>
+              <h3 className="font-bold text-[#172033] dark:text-[#f1f5f9] mb-3 relative z-10">{step.title}</h3>
+              <p className="text-sm text-[#475467] dark:text-slate-300 relative z-10">{step.desc}</p>
             </div>
           ))}
         </div>
@@ -78,26 +78,26 @@ export default function MiningPage({ lang }: Props) {
       <div className="grid lg:grid-cols-2 gap-12">
         {/* Withdrawals */}
         <div className="card-white p-8">
-          <h2 className="text-2xl font-bold text-[#172033] mb-6">{t.withdrawal_title}</h2>
+          <h2 className="text-2xl font-bold text-[#172033] dark:text-[#f1f5f9] mb-6">{t.withdrawal_title}</h2>
           <ol className="space-y-4 mb-6">
             {t.withdrawal_steps.map((step, i) => (
               <li key={i} className="flex items-start gap-3">
                 <span className="w-8 h-8 rounded-full bg-[#1746D2] text-white flex items-center justify-center font-bold shrink-0">{i + 1}</span>
-                <span className="text-[#475467] pt-1.5">{step}</span>
+                <span className="text-[#475467] dark:text-slate-300 pt-1.5">{step}</span>
               </li>
             ))}
           </ol>
-          <p className="text-sm text-[#475467]">{t.withdrawal_info}</p>
-          <p className="mt-4 text-sm text-red-600 font-medium">{t.balance_note}</p>
+          <p className="text-sm text-[#475467] dark:text-slate-300">{t.withdrawal_info}</p>
+          <p className="mt-4 text-sm text-red-700 dark:text-red-400 font-medium">{t.balance_note}</p>
         </div>
 
         {/* Fees */}
         <div className="card-white p-8">
-          <h2 className="text-2xl font-bold text-[#172033] mb-6">{t.fees_title}</h2>
+          <h2 className="text-2xl font-bold text-[#172033] dark:text-[#f1f5f9] mb-6">{t.fees_title}</h2>
           <ul className="space-y-3">
             {t.fees_items.map((item, i) => (
-              <li key={i} className="flex items-start gap-2 text-[#475467]">
-                <span className="text-[#1746D2] mt-1">•</span>
+              <li key={i} className="flex items-start gap-2 text-[#475467] dark:text-slate-300">
+                <span className="text-[#1746D2] dark:text-[#60a5fa] mt-1" aria-hidden="true">•</span>
                 <span>{item}</span>
               </li>
             ))}

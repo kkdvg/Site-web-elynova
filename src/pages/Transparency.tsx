@@ -80,31 +80,31 @@ export default function TransparencyPage({ lang }: Props) {
   return (
     <div className="max-w-4xl mx-auto px-6 py-24">
       <div className="text-center mb-16">
-        <h1 className="text-4xl md:text-5xl font-black text-[#172033] mb-6">{t.title}</h1>
-        <p className="text-lg text-[#475467]">{t.subtitle}</p>
-        <p className="text-sm text-[#475467] mt-2">{t.last_updated}</p>
+        <h1 className="text-4xl md:text-5xl font-black text-[#172033] dark:text-[#f1f5f9] mb-6">{t.title}</h1>
+        <p className="text-lg text-[#475467] dark:text-slate-300">{t.subtitle}</p>
+        <p className="text-sm text-[#475467] dark:text-slate-300 mt-2">{t.last_updated}</p>
       </div>
 
-      <div className="bg-amber-50 border border-amber-200 rounded-2xl p-6 mb-12 flex items-start gap-3">
-        <AlertTriangle className="text-amber-500 shrink-0 mt-0.5" />
-        <p className="text-sm text-amber-800">{t.alert}</p>
+      <div className="bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 rounded-2xl p-6 mb-12 flex items-start gap-3">
+        <AlertTriangle className="text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" aria-hidden="true" />
+        <p className="text-sm text-amber-900 dark:text-amber-200">{t.alert}</p>
       </div>
 
       <div className="space-y-12 mb-16">
         {t.sections.map((section, si) => (
           <div key={si} className="card-white p-8">
-            <h2 className="text-xl font-bold text-[#172033] mb-6">{section.title}</h2>
+            <h2 className="text-xl font-bold text-[#172033] dark:text-[#f1f5f9] mb-6">{section.title}</h2>
             <div className="space-y-4">
               {section.items.map((item, i) => (
-                <div key={i} className="flex items-center justify-between py-3 border-b border-[#E5EAF2] last:border-0">
-                  <span className="text-[#475467] text-sm">{item.label}</span>
+                <div key={i} className="flex items-center justify-between py-3 border-b border-[#E5EAF2] dark:border-[#1e293b] last:border-0 gap-4">
+                  <span className="text-[#475467] dark:text-slate-300 text-sm">{item.label}</span>
                   <div className="flex items-center gap-3">
                     {item.value.includes('TBD') || item.value.includes('À') ? (
-                      <span className="text-xs text-amber-600 font-medium bg-amber-50 px-3 py-1 rounded-full">{item.value}</span>
+                      <span className="text-xs text-amber-800 dark:text-amber-300 font-medium bg-amber-50 dark:bg-amber-950/50 px-3 py-1 rounded-full">{item.value}</span>
                     ) : (
                       <>
-                        <span className="text-[#172033] font-mono text-sm">{item.value}</span>
-                        {item.verified && <CheckCircle2 size={16} className="text-emerald-500" />}
+                        <span className="text-[#172033] dark:text-[#f1f5f9] font-mono text-sm">{item.value}</span>
+                        {item.verified && <CheckCircle2 size={16} className="text-emerald-600 dark:text-emerald-400" aria-hidden="true" />}
                       </>
                     )}
                   </div>
@@ -112,19 +112,19 @@ export default function TransparencyPage({ lang }: Props) {
               ))}
             </div>
             {section.note && (
-              <p className="text-xs text-[#475467] mt-4 italic">{section.note}</p>
+              <p className="text-xs text-[#475467] dark:text-slate-300 mt-4 italic">{section.note}</p>
             )}
           </div>
         ))}
       </div>
 
       <div className="card-white p-8 text-center">
-        <h3 className="font-bold text-[#172033] mb-4">{isEn ? 'Explore on Blockchain' : 'Explorer sur la Blockchain'}</h3>
-        <a href={t.links.solscan} target="_blank" rel="noreferrer" className="btn-primary inline-flex">
+        <h2 className="font-bold text-[#172033] dark:text-[#f1f5f9] mb-4">{isEn ? 'Explore on Blockchain' : 'Explorer sur la Blockchain'}</h2>
+        <a href={t.links.solscan} target="_blank" rel="noopener noreferrer" className="btn-primary inline-flex">
           {isEn ? 'Open Solscan' : 'Ouvrir Solscan'}
-          <ExternalLink size={16} />
+          <ExternalLink size={16} aria-hidden="true" />
         </a>
-        <p className="text-sm text-[#475467] mt-4">{t.links.explorer_hint}</p>
+        <p className="text-sm text-[#475467] dark:text-slate-300 mt-4">{t.links.explorer_hint}</p>
       </div>
     </div>
   );

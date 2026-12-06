@@ -61,7 +61,7 @@ export default function TokenomicsPage({ lang }: Props) {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-white via-[#EFF4FF]/40 to-[#FFF0F8]/20">
+    <div className="min-h-screen bg-gradient-to-br from-white via-[#EFF4FF]/40 to-[#FFF0F8]/20 dark:from-[#0a0f1a] dark:via-[#0f1d32]/60 dark:to-[#1a0f1e]/30">
 
       {/* ── Hero Header ── */}
       <section className="pt-32 pb-16 px-6">
@@ -70,9 +70,9 @@ export default function TokenomicsPage({ lang }: Props) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 px-4 py-2 bg-[#EFF4FF] text-[#1746D2] rounded-full text-sm font-semibold mb-6"
+            className="inline-flex items-center gap-2 px-4 py-2 bg-[#EFF4FF] dark:bg-[#0f1d32] text-[#1746D2] dark:text-[#60a5fa] rounded-full text-sm font-semibold mb-6"
           >
-            <span className="w-2 h-2 bg-[#1746D2] rounded-full animate-pulse" />
+            <span className="w-2 h-2 bg-[#1746D2] dark:bg-[#60a5fa] rounded-full animate-pulse" />
             {isEn ? 'Official Tokenomics' : 'Tokenomics Officielle'}
           </motion.div>
 
@@ -80,7 +80,7 @@ export default function TokenomicsPage({ lang }: Props) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-5xl md:text-7xl font-black text-[#172033] mb-6 tracking-tight"
+            className="text-5xl md:text-7xl font-black text-[#172033] dark:text-[#f1f5f9] mb-6 tracking-tight"
           >
             {isEn ? (
               <>The <span className="gradient-text">ELY</span> Token</>
@@ -93,7 +93,7 @@ export default function TokenomicsPage({ lang }: Props) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-xl text-[#475467] max-w-2xl mx-auto leading-relaxed"
+            className="text-xl text-[#475467] dark:text-slate-300 max-w-2xl mx-auto leading-relaxed"
           >
             {isEn
               ? 'Transparent allocation model verified on-chain. Total supply: 350,000,000 ELY.'
@@ -111,8 +111,11 @@ export default function TokenomicsPage({ lang }: Props) {
               <div className="absolute inset-0 bg-[#1746D2]/10 rounded-full blur-3xl scale-150" />
               <img
                 src="/assets/token_1767780195906-1jc-AAZZ.png"
-                alt="ELY Token"
-                className="relative w-48 h-48 md:w-64 md:h-64 object-contain"
+                alt={isEn ? 'ElyNova ELY Token emblem' : 'Emblème du token ElyNova ELY'}
+                width={256}
+                height={256}
+                decoding="async"
+                className="relative w-48 h-48 md:w-64 md:h-64 object-contain animate-float"
                 style={{ animation: 'float 6s ease-in-out infinite' }}
               />
             </div>
@@ -121,7 +124,7 @@ export default function TokenomicsPage({ lang }: Props) {
       </section>
 
       {/* ── Key Stats Bar ── */}
-      <section className="py-10 px-6 border-y border-[#E5EAF2] bg-white/80 backdrop-blur-sm sticky top-20 z-30">
+      <section className="py-10 px-6 border-y border-[#E5EAF2] dark:border-[#1e293b] bg-white/80 dark:bg-[#0f1d32]/80 backdrop-blur-sm sticky top-20 z-30">
         <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6">
           {[
             { label: isEn ? 'Symbol' : 'Symbole', value: 'ELY' },
@@ -137,8 +140,8 @@ export default function TokenomicsPage({ lang }: Props) {
               transition={{ delay: i * 0.1 }}
               className="text-center"
             >
-              <p className="text-xs uppercase tracking-wider text-[#475467] mb-1">{stat.label}</p>
-              <p className="text-lg md:text-xl font-black text-[#172033]">{stat.value}</p>
+              <p className="text-xs uppercase tracking-wider text-[#475467] dark:text-slate-300 mb-1">{stat.label}</p>
+              <p className="text-lg md:text-xl font-black text-[#172033] dark:text-[#f1f5f9]">{stat.value}</p>
             </motion.div>
           ))}
         </div>
@@ -193,16 +196,16 @@ export default function TokenomicsPage({ lang }: Props) {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.12 }}
-                className="flex items-center justify-between p-5 rounded-2xl bg-white border border-[#E5EAF2] hover:border-[#1746D2]/30 hover:shadow-lg transition-all group cursor-default"
+                className="flex items-center justify-between p-5 rounded-2xl bg-white dark:bg-[#0f1d32] border border-[#E5EAF2] dark:border-[#1e293b] hover:border-[#1746D2]/30 hover:shadow-lg transition-all group cursor-default"
               >
                 <div className="flex items-center gap-4">
                   <div
-                    className="w-4 h-4 rounded-full shrink-0 ring-2 ring-white shadow-sm"
+                    className="w-4 h-4 rounded-full shrink-0 ring-2 ring-white dark:ring-[#0f1d32] shadow-sm"
                     style={{ backgroundColor: seg.color }}
                   />
                   <div>
-                    <span className="font-bold text-[#172033] block">{seg.name}</span>
-                    <span className="text-xs text-[#475467]">{seg.count} ELY</span>
+                    <span className="font-bold text-[#172033] dark:text-[#f1f5f9] block">{seg.name}</span>
+                    <span className="text-xs text-[#475467] dark:text-slate-300">{seg.count} ELY</span>
                   </div>
                 </div>
                 <span
@@ -218,9 +221,9 @@ export default function TokenomicsPage({ lang }: Props) {
       </section>
 
       {/* ── Allocation Details ── */}
-      <section className="py-20 px-6 bg-white/60">
+      <section className="py-20 px-6 bg-white/60 dark:bg-[#0f1d32]/40">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-black text-[#172033] mb-10 text-center">
+          <h2 className="text-3xl font-black text-[#172033] dark:text-[#f1f5f9] mb-10 text-center">
             {isEn ? 'Allocation Breakdown' : 'Répartition des Allocations'}
           </h2>
 
@@ -243,14 +246,14 @@ export default function TokenomicsPage({ lang }: Props) {
                   </div>
                   <div className="flex-1">
                     <div className="flex flex-wrap items-center gap-3 mb-2">
-                      <h3 className="font-bold text-xl text-[#172033]">
+                      <h3 className="font-bold text-xl text-[#172033] dark:text-[#f1f5f9]">
                         {isEn ? alloc.title_en : alloc.title_fr}
                       </h3>
-                      <span className="text-sm font-mono font-bold text-[#1746D2] bg-[#EFF4FF] px-3 py-1 rounded-lg">
+                      <span className="text-sm font-mono font-bold text-[#1746D2] dark:text-[#60a5fa] bg-[#EFF4FF] dark:bg-[#1e293b] px-3 py-1 rounded-lg">
                         {isEn ? alloc.qty : alloc.qty_fr}
                       </span>
                     </div>
-                    <p className="text-[#475467] leading-relaxed">
+                    <p className="text-[#475467] dark:text-slate-300 leading-relaxed">
                       {isEn ? alloc.dest_en : alloc.dest_fr}
                     </p>
                   </div>
@@ -264,14 +267,14 @@ export default function TokenomicsPage({ lang }: Props) {
       {/* ── Consistency Rules ── */}
       <section className="py-20 px-6">
         <div className="max-w-4xl mx-auto">
-          <div className="bg-gradient-to-r from-[#1746D2]/5 to-[#D12B9A]/5 rounded-3xl p-10 border border-[#E5EAF2]">
-            <h3 className="font-bold text-xl text-[#172033] mb-6 flex items-center gap-3">
+          <div className="bg-gradient-to-r from-[#1746D2]/5 to-[#D12B9A]/5 dark:from-[#1746D2]/15 dark:to-[#D12B9A]/15 rounded-3xl p-10 border border-[#E5EAF2] dark:border-[#1e293b]">
+            <h2 className="font-bold text-xl text-[#172033] dark:text-[#f1f5f9] mb-6 flex items-center gap-3">
               <span className="w-10 h-10 rounded-xl bg-[#1746D2] flex items-center justify-center">
-                <CheckCircle2 size={20} className="text-white" />
+                <CheckCircle2 size={20} className="text-white" aria-hidden="true" />
               </span>
               {isEn ? 'Consistency Rules' : 'Règles de Cohérence'}
-            </h3>
-            <ul className="space-y-3 text-[#475467]">
+            </h2>
+            <ul className="space-y-3 text-[#475467] dark:text-slate-300">
               {[
                 isEn
                   ? 'All allocations sum to exactly 100% and 350,000,000 ELY.'
@@ -305,19 +308,17 @@ export default function TokenomicsPage({ lang }: Props) {
           <h2 className="text-3xl md:text-4xl font-black mb-6">
             {isEn ? 'Explore the Full Token Page' : 'Explorer la Page Token Complète'}
           </h2>
-          <p className="text-lg opacity-85 mb-10">
+          <p className="text-lg opacity-95 mb-10">
             {isEn
               ? 'View detailed token information, contract details, and utility features on the Token page.'
               : 'Consultez les informations détaillées du token, les détails du contrat et les fonctionnalités utilitaires sur la page Token.'}
           </p>
           <Link to="/token" className="inline-flex items-center gap-2 bg-white text-[#1746D2] px-8 py-4 rounded-xl font-bold hover:bg-slate-100 transition-colors">
             {isEn ? 'Go to Token Page' : 'Aller vers la Page Token'}
-            <ArrowRight size={20} />
+            <ArrowRight size={20} aria-hidden="true" />
           </Link>
         </div>
       </section>
-
-      <style>{`@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }`}</style>
     </div>
   );
 }

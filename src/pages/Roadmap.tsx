@@ -26,10 +26,10 @@ export default function RoadmapPage({ lang }: Props) {
   return (
     <div className="max-w-4xl mx-auto px-6 py-24">
       <div className="text-center mb-16">
-        <h1 className="text-4xl md:text-5xl font-black text-[#172033] mb-6">
+        <h1 className="text-4xl md:text-5xl font-black text-[#172033] dark:text-[#f1f5f9] mb-6">
           {isEn ? 'Roadmap' : 'Feuille de Route'}
         </h1>
-        <p className="text-lg text-[#475467]">
+        <p className="text-lg text-[#475467] dark:text-slate-300">
           {isEn
             ? 'Key milestones for the ElyNova ecosystem development and growth.'
             : 'Jalons clés pour le développement et la croissance de l\'écosystème ElyNova.'}
@@ -65,22 +65,22 @@ export default function RoadmapPage({ lang }: Props) {
                 <div className="ml-16 md:ml-0 flex-1 card-white p-6 hover:border-[#1746D2]/30 transition-all">
                   <div className="flex items-center gap-3 mb-3 flex-wrap">
                     <span className={`px-3 py-1 rounded-full text-xs font-bold ${
-                      phase.status === 'completed' ? 'bg-emerald-100 text-emerald-700' :
-                      phase.status === 'in_progress' ? 'bg-blue-100 text-blue-700' : 'bg-slate-100 text-slate-600'
+                      phase.status === 'completed' ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300' :
+                      phase.status === 'in_progress' ? 'bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300'
                     }`}>
                       {phase.status === 'completed' ? `✓ ${isEn ? 'Completed' : 'Terminé'}` :
                        phase.status === 'in_progress' ? `◌ ${isEn ? 'In Progress' : 'En cours'}` :
                        `○ ${isEn ? 'Planned' : 'Prévu'}`}
                     </span>
-                    <h3 className="font-bold text-[#172033]">{phase.title}</h3>
+                    <h2 className="font-bold text-[#172033] dark:text-[#f1f5f9]">{phase.title}</h2>
                   </div>
-                  <p className="text-xs text-[#475467] font-mono mb-4">{phase.phase}</p>
+                  <p className="text-xs text-[#475467] dark:text-slate-300 font-mono mb-4">{phase.phase}</p>
                   <ul className="space-y-2">
                     {phase.items.map(item => (
-                      <li key={item} className="flex items-center gap-2 text-sm text-[#475467]">
+                      <li key={item} className="flex items-center gap-2 text-sm text-[#475467] dark:text-slate-300">
                         <span className={`w-1.5 h-1.5 rounded-full shrink-0 ${
                           phase.status === 'completed' ? 'bg-emerald-500' :
-                          phase.status === 'in_progress' ? 'bg-blue-500' : 'bg-slate-300'
+                          phase.status === 'in_progress' ? 'bg-blue-500' : 'bg-slate-400'
                         }`} />
                         {item}
                       </li>

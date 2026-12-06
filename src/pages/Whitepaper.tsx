@@ -81,7 +81,7 @@ export default function WhitepaperPage({ lang }: Props) {
               transition={{ delay: i * 0.08 }}
               className="text-center p-4"
             >
-              <h3 className="text-2xl font-black text-[#172033]">{h.value}</h3>
+              <p className="text-2xl font-black text-[#172033]">{h.value}</p>
               <p className="text-xs text-[#475467] mt-1 uppercase tracking-wider">{isEn ? h.label_en : h.label_fr}</p>
             </motion.div>
           ))}
@@ -247,7 +247,7 @@ export default function WhitepaperPage({ lang }: Props) {
                     <span className="text-2xl font-black text-[#1746D2]">{item.pct}</span>
                   </div>
                   <div className="flex-1 border-l-4 border-[#1746D2]/20 pl-4">
-                    <h4 className="font-bold text-[#172033]">{item.label}</h4>
+                    <h3 className="font-bold text-[#172033]">{item.label}</h3>
                     <p className="text-sm text-[#475467]">{item.detail}</p>
                   </div>
                 </div>
@@ -345,7 +345,7 @@ export default function WhitepaperPage({ lang }: Props) {
                       }`}>
                         {m.status === 'completed' ? '✓ Done' : m.status === 'in_progress' ? '◌ In progress' : '○ Planned'}
                       </span>
-                      <h4 className="font-bold text-[#172033]">{isEn ? m.title_en : m.title_fr}</h4>
+                      <h3 className="font-bold text-[#172033]">{isEn ? m.title_en : m.title_fr}</h3>
                     </div>
                     <p className="text-sm text-[#475467] leading-relaxed">{isEn ? m.desc_en : m.desc_fr}</p>
                   </div>
@@ -472,7 +472,7 @@ export default function WhitepaperPage({ lang }: Props) {
                 <div key={i} className="card-white p-5 flex items-start gap-5 hover:shadow-md transition-all">
                   <span className="text-4xl font-black text-[#1746D2]/15 shrink-0">{item.step}</span>
                   <div>
-                    <h4 className="font-bold text-[#172033] mb-1">{isEn ? item.title_en : item.title_fr}</h4>
+                    <h3 className="font-bold text-[#172033] mb-1">{isEn ? item.title_en : item.title_fr}</h3>
                     <p className="text-sm text-[#475467] leading-relaxed">{isEn ? item.desc_en : item.desc_fr}</p>
                   </div>
                 </div>

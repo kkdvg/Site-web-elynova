@@ -22,8 +22,8 @@ export default function EcosystemPage({ lang }: Props) {
   return (
     <div className="max-w-7xl mx-auto px-6 py-24">
       <div className="text-center max-w-3xl mx-auto mb-16">
-        <h1 className="text-4xl md:text-5xl font-black text-[#172033] mb-6">{t.title}</h1>
-        <p className="text-lg text-[#475467]">{t.subtitle}</p>
+        <h1 className="text-4xl md:text-5xl font-black text-[#172033] dark:text-[#f1f5f9] mb-6">{t.title}</h1>
+        <p className="text-lg text-[#475467] dark:text-slate-300">{t.subtitle}</p>
       </div>
 
       <div className="grid md:grid-cols-2 gap-8">
@@ -31,17 +31,17 @@ export default function EcosystemPage({ lang }: Props) {
           <div key={i} className="card-white p-8 relative overflow-hidden group hover:border-[#1746D2]/30 hover:shadow-xl transition-all">
             <span className={`absolute top-6 right-6 px-3 py-1 rounded-full text-xs font-bold ${prod.status_badge}`}>{prod.status}</span>
             <div className="w-14 h-14 rounded-2xl bg-[#1746D2]/10 flex items-center justify-center mb-6 group-hover:bg-[#1746D2] transition-colors">
-              <prod.icon className="w-7 h-7 text-[#1746D2] group-hover:text-white transition-colors" />
+              <prod.icon className="w-7 h-7 text-[#1746D2] dark:text-[#60a5fa] group-hover:text-white transition-colors" aria-hidden="true" />
             </div>
-            <h3 className="font-bold text-2xl text-[#172033] mb-4">{lang === 'en' ? prod.title_en : prod.title_fr}</h3>
-            <p className="text-[#475467] mb-6">{lang === 'en' ? prod.desc_en : prod.desc_fr}</p>
+            <h2 className="font-bold text-2xl text-[#172033] dark:text-[#f1f5f9] mb-4">{lang === 'en' ? prod.title_en : prod.title_fr}</h2>
+            <p className="text-[#475467] dark:text-slate-300 mb-6">{lang === 'en' ? prod.desc_en : prod.desc_fr}</p>
           </div>
         ))}
       </div>
 
       <div className="mt-16 text-center">
         <Link to="/transparency" className="btn-primary inline-flex">
-          {lang === 'en' ? 'View Transparency Data' : 'Voir les Données de Transparence'} <ArrowRight size={18} />
+          {lang === 'en' ? 'View Transparency Data' : 'Voir les Données de Transparence'} <ArrowRight size={18} aria-hidden="true" />
         </Link>
       </div>
     </div>
